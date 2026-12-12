@@ -221,6 +221,24 @@ Its role is constraint enforcement and state management.
 - Matrix → records resulting epistemic states
 - Legacy → preserves unresolved or inadmissible structures
 
+## Output format (intake channel for the matrix)
+
+The pipeline emits audited knowledge as line-based JSONL: one valid JSON
+object per line. This keeps ingestion memory-low and makes files robust
+against interrupted runs (a torn line is discarded, the rest stays valid).
+
+Minimal example (illustrative; the normative schema follows in the
+repository as it stabilizes):
+
+```json
+{"id": "m-000001", "type": "problem", "domain": "example", "context": "...", "claim": "...", "provenance": {"source": "...", "run": "..."}, "audit": {"state": "admissible"}}
+```
+
+Every line binds its statement to a concrete problem context and carries
+provenance and audit state — the same admissibility rules that govern the
+pipeline. This format is the intake channel for the knowledge matrix;
+scale targets and results are published as they come in.
+
 ## Where this goes
 
 MMS is built to govern knowledge at scale — the feasibility
