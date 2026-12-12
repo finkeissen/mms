@@ -1,15 +1,29 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite it as below."
 title: "The Matrix Management System (MMS): a DBMS engine for knowledge"
+message: "If you use this work, please cite it using the metadata below."
 type: software
 authors:
   - family-names: Finkeissen
     given-names: Ekkehard
-version: "0.1.0"
-license: "LicenseRef-all-rights-reserved"
-repository-code: "https://github.com/finkeissen/mms"
-abstract: "Defines roles, responsibilities, and governance for the knowledge matrix. Builds on Research-Program (theory) and provides the organizational basis for the Matrix."
+    website: "https://finkeissen.github.io/"
+abstract: >-
+  The Matrix Management System defines roles, responsibilities and
+  governance for the knowledge matrix: who may write which claim, under
+  which audit, with which provenance. It builds on the research program
+  (theory) and provides the organizational basis for the Matrix.
 keywords:
   - knowledge-management
   - governance
   - dbms
+  - data-quality
+license: LicenseRef-all-rights-reserved
+version: "0.1.0"
+date-released: "2026-12-12"
+repository-code: "https://github.com/finkeissen/mms"
+identifiers:
+  - type: url
+    value: "https://github.com/finkeissen/research-program"
+    description: theory layer
+  - type: url
+    value: "https://github.com/finkeissen/matrix"
+    description: knowledge matrix built on this system
