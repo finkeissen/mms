@@ -1,5 +1,8 @@
 # MMS – Matrix Management System
 
+> **Finkeissen Research Program — Step 2: MMS (Matrix Management System).** Public, normative requirements of the Matrix Management System: constraint execution and governance for epistemic admissibility.  
+> Start here: [finkeissen/finkeissen](https://github.com/finkeissen/finkeissen) · Previous: [research-program](https://github.com/finkeissen/research-program) · Next: [matrix](https://github.com/finkeissen/matrix)
+
 This repository contains the **public, normative requirements** of the
 **Matrix Management System (MMS)**.
 
