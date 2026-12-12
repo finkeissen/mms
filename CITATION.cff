@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Matrix Management System (MMS): a DBMS engine for knowledge"
+type: software
+authors:
+  - family-names: Finkeissen
+    given-names: Ekkehard
+version: "0.1.0"
+license: "LicenseRef-all-rights-reserved"
+repository-code: "https://github.com/finkeissen/mms"
+abstract: "Defines roles, responsibilities, and governance for the knowledge matrix. Builds on Research-Program (theory) and provides the organizational basis for the Matrix."
+keywords:
+  - knowledge-management
+  - governance
+  - dbms
