@@ -221,3 +221,10 @@ Its role is constraint enforcement and state management.
 - Matrix → records resulting epistemic states
 - Legacy → preserves unresolved or inadmissible structures
 
+## Where this goes
+
+MMS is built to govern knowledge at scale — the feasibility
+target is a matrix beyond ten million elements. Results from
+scaling runs are published as they come in. What this becomes,
+beyond governance: announced here, in due time.
+

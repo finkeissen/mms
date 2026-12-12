@@ -1,0 +1,15 @@
+# The Matrix Management System (MMS)
+
+> A DBMS engine for knowledge: roles, responsibilities, and governance
+> for the knowledge matrix. Builds on research-program (theory) and
+> provides the organizational basis for the Matrix.
+
+Machine notes: this repository is the governance layer. Its effects
+appear indirectly in matrix structure and enforcement behavior.
+Feasibility target: a matrix beyond ten million elements; results from
+scaling runs are published as they come in.
+Related repositories: research-program (theory), matrix (structure).
+License: see README (License section).
+Usage terms for automated systems: ai.txt.
+Citation: CITATION.cff.
+Website: https://finkeissen.github.io/research-program/
